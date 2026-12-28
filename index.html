@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Browser settings and the title shown in the tab. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shubham Kumar — Computer Science Engineering student and aspiring software engineer.">
+  <title>Shubham Kumar | Home</title>
+  <!-- One shared stylesheet keeps the four pages visually consistent. -->
+  <link rel="stylesheet" href="style.css">
+  <!-- jQuery is used for the small scroll-driven image and text change on this page. -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Main navigation links the home page and three supporting pages. -->
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html">SHUBHAM <span>KUMAR</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="education.html">Education</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero area introduces the owner and points visitors to the portfolio pages. -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">COMPUTER SCIENCE STUDENT · FULL STACK DEVELOPER</p>
+        <h1>Building useful things<br><span>with code and curiosity.</span></h1>
+        <p class="hero-intro">I’m Shubham, a Computer Science Engineering student interested in scalable software, AI systems, and solving practical engineering problems.</p>
+        <div class="hero-actions"><a class="button button-light" href="projects.html">Explore my projects</a><a class="button button-outline" href="downloads/Shubham_Kumar_Resume.docx" download>Download resume (.docx) ↓</a><a class="quiet-link" href="#contact">Contact me ↓</a></div>
+      </div>
+      <!-- Profile image with two decorative CSS orbit outlines. -->
+      <div class="hero-art"><div class="profile-frame"><img class="profile-photo" src="images/profile.jpg" alt="Profile photo of Shubham Kumar"></div><div class="art-orbit orbit-one" aria-hidden="true"></div><div class="art-orbit orbit-two" aria-hidden="true"></div><span class="art-caption" aria-hidden="true">LEARN · BUILD · SHARE</span></div>
+      <a class="scroll-cue" href="#scroll-story">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <!-- Scroll story: each panel pairs one photo with text that responds to scrolling. -->
+    <!-- jQuery reads scroll position and highlights the panel nearest the viewport center. -->
+    <section class="scroll-story tone-about" id="scroll-story" aria-label="Portfolio highlights">
+      <div class="story-heading"><p class="eyebrow">A QUICK INTRODUCTION</p><h2>What I spend my time building</h2><p>Scroll through a few parts of my work and interests.</p></div>
+      <div class="story-panels">
+        <article class="story-panel is-active">
+          <div class="story-image"><img src="images/self.jpeg" alt="Shubham Kumar" class="story-photo"><span class="image-index">01 / ABOUT</span></div>
+          <div class="story-text"><p class="eyebrow">A LITTLE ABOUT ME</p><h3>Curious by nature.<br>Practical by habit.</h3><p>I’m building a strong foundation in Python, data structures, algorithms, DBMS, and software development.</p><a class="arrow-link" href="about.html">More about me <span>↗</span></a></div>
+        </article>
+        <article class="story-panel">
+          <div class="story-image"><img src="images/ContextScaleAI.png" alt="Context Scale AI project" class="story-photo"><span class="image-index">02 / PROJECTS</span></div>
+          <div class="story-text"><p class="eyebrow">SELECTED WORK</p><h3>Ideas become<br>working systems.</h3><p>My work includes a document intelligence and RAG platform in development, and a multi-agent system for security monitoring.</p><a class="arrow-link" href="projects.html">See projects and events <span>↗</span></a></div>
+        </article>
+        <article class="story-panel">
+          <div class="story-image"><img src="images/nptel_certificate.jpg" alt="NPTEL certificate" class="story-photo"><span class="image-index">03 / LEARNING</span></div>
+          <div class="story-text"><p class="eyebrow">ALWAYS LEARNING</p><h3>Foundations first.<br>Keep exploring.</h3><p>I’m studying Computer Science Engineering at CMR Institute of Technology and continuing to build practical software skills.</p><a class="arrow-link" href="education.html">Education and certificates <span>↗</span></a></div>
+        </article>
+      </div>
+      <div class="story-progress" aria-label="Scroll story progress"><span class="progress-segment active"></span><span class="progress-segment"></span><span class="progress-segment"></span></div>
+    </section>
+
+    <!-- Contact section intentionally avoids exposing a phone number in the page source. -->
+    <section class="contact-band" id="contact"><div><p class="eyebrow">HAVE A PROJECT OR IDEA?</p><h2>Let’s get in touch.</h2><p>For conversations about projects, collaboration, or opportunities.</p></div><a class="button button-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shubhamkumar7cr@gmail.com" target="_blank" rel="noopener">Email me in Gmail <span>↗</span></a></section>
+  </main>
+
+  <!-- Footer repeats page navigation for convenient access at the bottom. -->
+  <footer class="site-footer"><span>© SHUBHAM KUMAR</span><span>Made with HTML, CSS, JavaScript & jQuery</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
